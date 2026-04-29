@@ -1,0 +1,34 @@
+ # Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.py[cod]
+
+# Local data and cache
+runs/
+/explorer.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Embeddings cache (big files)
+*.npy
+data/embeddings_*
+
+# Editor
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Secrets (just in case)
+.env
+*.env
+
+# Build artifacts
+*.zip
+build/
+dist/
+*.egg-info/
